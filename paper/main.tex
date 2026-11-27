@@ -1,0 +1,23 @@
+\documentclass[11pt,twocolumn]{article}
+\usepackage[letterpaper,margin=.78in,columnsep=.27in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,amsmath,amssymb,booktabs,graphicx,xcolor,hyperref,titlesec,fancyhdr,placeins}
+\definecolor{petrol}{RGB}{22,79,81}
+\hypersetup{colorlinks=true,allcolors=petrol}
+\titleformat{\section}{\large\bfseries\color{petrol}}{\thesection}{.55em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.5em}{}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\itshape Satellite road networks}\fancyhead[R]{\small Research article}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}\setlength{\emergencystretch}{2em}
+\newcommand{\IoU}{\operatorname{IoU}}
+\title{\bfseries Counterfactual Utility-Guided Graph Refinement for Road Network Extraction from Satellite Imagery Using Mamba-UNet}
+\author{}\date{}
+\begin{document}
+\raggedbottom\maketitle
+\input{sections/introduction}
+\input{sections/method}
+\input{sections/evaluation}
+\FloatBarrier
+\input{sections/discussion}
+\bibliographystyle{plain}\bibliography{references}
+\end{document}
+

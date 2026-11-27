@@ -1,0 +1,41 @@
+# Data and private assets
+data/
+datasets/
+private/
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Training artifacts and outputs
+checkpoints/
+outputs/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.npz
+*.npy
+*.log
+
+# Python and notebook runtime
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Compiled manuscript PDF may embed source imagery; keep it out of this code/results repo.
+paper/main.pdf

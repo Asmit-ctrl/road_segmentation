@@ -1,0 +1,8 @@
+\begin{table*}[ht]\centering\small
+\caption{DeepGlobe paired evaluation on 622 tiles. Pixel metrics are fractions.}\label{tab:dg}
+\begin{tabular}{lrrrrr}\toprule
+Policy & IoU & Dice & Precision & Recall & clDice\\\midrule
+Mamba-UNet & 0.4508 & 0.6215 & \textbf{0.6235} & 0.6195 & 0.6996\\
+Mamba-UNet + Path GNN & 0.4508 & 0.6215 & \textbf{0.6235} & 0.6195 & 0.6996\\
+Counterfactual utility & \textbf{0.4513} & \textbf{0.6219} & 0.6216 & \textbf{0.6223} & \textbf{0.7001}\\
+\bottomrule\end{tabular}\end{table*}

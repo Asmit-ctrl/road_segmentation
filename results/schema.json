@@ -1,0 +1,60 @@
+{
+  "title": "Registered Kaggle protocol (required fields)",
+  "type": "object",
+  "required": [
+    "smoke",
+    "models",
+    "deepglobe_status",
+    "splits"
+  ],
+  "properties": {
+    "smoke": {
+      "const": false
+    },
+    "models": {
+      "const": [
+        "Mamba-UNet",
+        "Path confidence",
+        "Counterfactual utility",
+        "Strict risk"
+      ]
+    },
+    "deepglobe_status": {
+      "enum": [
+        "DeepGlobe_new_tiles",
+        "DeepGlobe_development"
+      ]
+    },
+    "splits": {
+      "type": "object",
+      "required": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "properties": {
+        "train": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "validation": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "test": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
