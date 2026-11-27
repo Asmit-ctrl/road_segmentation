@@ -1,0 +1,7 @@
+dataset,policy,tiles,IoU_percent,Dice_percent,clDice_percent,restored_sampled_pairs,extra_false_sampled_pairs,APLS
+DeepGlobe,Mamba-UNet,622,45.085,62.15,69.956,0,0,
+DeepGlobe,Path confidence (no edits),622,45.085,62.15,69.956,0,0,
+DeepGlobe,Counterfactual utility,622,45.133,62.195,70.01,14703,1023,
+SpaceNet3,Mamba-UNet,48,19.3347,32.4042,34.6555,0,0,0.1057206
+SpaceNet3,Path confidence (no edits),48,19.3347,32.4042,34.6555,0,0,0.1057206
+SpaceNet3,Counterfactual utility,48,19.3726,32.4573,34.7012,805,40,0.1103307
